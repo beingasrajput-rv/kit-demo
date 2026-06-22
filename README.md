@@ -1,3 +1,4 @@
 # kit-demo
-This is my first Git Repository
-author - Rajveer
+This is my first Git Repository.
+<br>
+Author - Rajveer
